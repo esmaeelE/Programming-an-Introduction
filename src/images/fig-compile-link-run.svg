@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="170" viewBox="0 0 940 170" font-family="'Segoe UI',Arial,sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+<rect width="940" height="170" fill="#fff"/>
+<text x="470" y="28" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">C++ build pipeline (simple view)</text>
+<g font-size="14" fill="#0f172a" text-anchor="middle">
+<rect x="30" y="65" width="150" height="55" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="105" y="98">Source (.cpp)</text>
+<rect x="220" y="65" width="150" height="55" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/><text x="295" y="98">Preprocess/Compile</text>
+<rect x="410" y="65" width="150" height="55" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="485" y="98">Object code</text>
+<rect x="600" y="65" width="120" height="55" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/><text x="660" y="98">Linker</text>
+<rect x="760" y="65" width="150" height="55" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/><text x="835" y="98">Executable</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)">
+<line x1="180" y1="92" x2="210" y2="92"/><line x1="370" y1="92" x2="400" y2="92"/><line x1="560" y1="92" x2="590" y2="92"/><line x1="720" y1="92" x2="750" y2="92"/>
+</g>
+</svg>

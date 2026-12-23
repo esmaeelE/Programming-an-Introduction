@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="270" viewBox="0 0 920 270" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+  <rect width="920" height="270" fill="#fff"/>
+  <text x="460" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">From source file to running program</text>
+  <rect x="18" y="90" width="128" height="64" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="82" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">source.cpp</text>
+  <line x1="146" y1="122" x2="166" y2="122" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="166" y="90" width="128" height="64" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="230" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">preprocessor</text>
+  <line x1="294" y1="122" x2="314" y2="122" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="314" y="90" width="128" height="64" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="378" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">compiler</text>
+  <line x1="442" y1="122" x2="462" y2="122" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="462" y="90" width="128" height="64" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="526" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">object file</text>
+  <line x1="590" y1="122" x2="610" y2="122" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="610" y="90" width="128" height="64" rx="10" fill="#fdf2f8" stroke="#ec4899" stroke-width="2"/>
+  <text x="674" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">linker</text>
+  <line x1="738" y1="122" x2="758" y2="122" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="758" y="90" width="128" height="64" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="822" y="128" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">executable</text>
+  <text x="148" y="185" text-anchor="middle" font-size="13" fill="#475569">expands #include</text>
+  <text x="148" y="203" text-anchor="middle" font-size="13" fill="#47548b">and #define</text>
+  <text x="444" y="185" text-anchor="middle" font-size="13" fill="#475569">turns C++ into</text>
+  <text x="444" y="203" text-anchor="middle" font-size="13" fill="#47548b">machine code</text>
+  <text x="740" y="185" text-anchor="middle" font-size="13" fill="#475569">combines all</text>
+  <text x="740" y="203" text-anchor="middle" font-size="13" fill="#47548b">object files</text>
+  <text x="450" y="245" text-anchor="middle" font-size="14" fill="#475569">this book chapter 15 focuses on the first box: the preprocessor</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="330" viewBox="0 0 770 330" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+  <rect width="770" height="330" fill="#fff"/>
+  <text x="385" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">How much memory basic types use</text>
+  <rect x="50" y="228" width="72" height="22" rx="6" fill="#ef4444" opacity="0.85"/>
+  <text x="86" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">1 B</text>
+  <text x="86" y="272" text-anchor="middle" font-size="14" fill="#334155">bool</text>
+  <rect x="150" y="228" width="72" height="22" rx="6" fill="#f59e0b" opacity="0.85"/>
+  <text x="186" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">1 B</text>
+  <text x="186" y="272" text-anchor="middle" font-size="14" fill="#334155">char</text>
+  <rect x="250" y="205" width="72" height="45" rx="6" fill="#10b981" opacity="0.85"/>
+  <text x="286" y="195" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">2 B</text>
+  <text x="286" y="272" text-anchor="middle" font-size="14" fill="#334155">short</text>
+  <rect x="350" y="160" width="72" height="90" rx="6" fill="#3b82f6" opacity="0.85"/>
+  <text x="386" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">4 B</text>
+  <text x="386" y="272" text-anchor="middle" font-size="14" fill="#334155">int</text>
+  <rect x="450" y="160" width="72" height="90" rx="6" fill="#8b5cf6" opacity="0.85"/>
+  <text x="486" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">4 B</text>
+  <text x="486" y="272" text-anchor="middle" font-size="14" fill="#334155">float</text>
+  <rect x="550" y="70" width="72" height="180" rx="6" fill="#ec4899" opacity="0.85"/>
+  <text x="586" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">8 B</text>
+  <text x="586" y="272" text-anchor="middle" font-size="14" fill="#334155">long</text>
+  <rect x="650" y="70" width="72" height="180" rx="6" fill="#64748b" opacity="0.85"/>
+  <text x="686" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">8 B</text>
+  <text x="686" y="272" text-anchor="middle" font-size="14" fill="#334155">double</text>
+  <line x1="40" y1="250" x2="730" y2="250" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="385" y="305" text-anchor="middle" font-size="14" fill="#475569">typical sizes on a 64-bit Linux system (use sizeof to check your machine)</text>
+</svg>

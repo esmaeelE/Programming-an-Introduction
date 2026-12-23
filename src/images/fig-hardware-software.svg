@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" font-family="'Segoe UI',Arial,sans-serif">
+<rect width="900" height="260" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Hardware and software work together</text>
+<rect x="70" y="70" width="320" height="140" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="230" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#1e3a8a">Hardware</text>
+<text x="230" y="132" text-anchor="middle" font-size="14" fill="#334155">CPU, RAM, disk, keyboard, screen</text>
+<text x="230" y="158" text-anchor="middle" font-size="14" fill="#334155">Executes machine instructions</text>
+<rect x="510" y="70" width="320" height="140" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+<text x="670" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#065f46">Software</text>
+<text x="670" y="132" text-anchor="middle" font-size="14" fill="#334155">OS, compilers, apps, your C++ code</text>
+<text x="670" y="158" text-anchor="middle" font-size="14" fill="#334155">Tells hardware what to do</text>
+<line x1="390" y1="140" x2="510" y2="140" stroke="#334155" stroke-width="2"/>
+<polygon points="510,140 498,134 498,146" fill="#334155"/>
+<polygon points="390,140 402,134 402,146" fill="#334155"/>
+<text x="450" y="128" text-anchor="middle" font-size="13" fill="#475569">instructions/results</text>
+</svg>

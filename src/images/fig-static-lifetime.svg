@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="305" viewBox="0 0 780 305" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+  <rect width="780" height="305" fill="#fff"/>
+  <text x="390" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">What survives between calls</text>
+  <text x="390" y="68" text-anchor="middle" font-size="14" fill="#475569">three calls to myFunc()</text>
+  <rect x="60" y="88" width="200" height="44" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="160" y="116" text-anchor="middle" font-size="15" fill="#1e3a8a">call 1</text>
+  <line x1="260" y1="110" x2="288" y2="110" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="288" y="88" width="200" height="44" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="388" y="116" text-anchor="middle" font-size="15" fill="#1e3a8a">call 2</text>
+  <line x1="488" y1="110" x2="516" y2="110" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="516" y="88" width="200" height="44" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="616" y="116" text-anchor="middle" font-size="15" fill="#1e3a8a">call 3</text>
+  <rect x="60" y="175" width="628" height="44" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+  <text x="80" y="203" font-size="14" fill="#0f172a">normal local:</text>
+  <text x="190" y="203" font-size="14" fill="#64748b">created and destroyed each call (value forgotten)</text>
+  <rect x="60" y="235" width="628" height="44" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="80" y="263" font-size="14" fill="#065f46">static local:</text>
+  <text x="195" y="263" font-size="14" fill="#065f46">one copy for the whole program (remembers 1, 2, 3)</text>
+  <line x1="360" y1="132" x2="360" y2="172" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="600" y1="132" x2="600" y2="232" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+</svg>

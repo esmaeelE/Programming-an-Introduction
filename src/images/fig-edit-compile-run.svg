@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="180" viewBox="0 0 860 180" font-family="'Segoe UI',Arial,sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+<rect width="860" height="180" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">The beginner workflow</text>
+<g font-size="16" fill="#0f172a">
+<rect x="40" y="70" width="150" height="56" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="115" y="104" text-anchor="middle">Edit code</text>
+<rect x="255" y="70" width="150" height="56" rx="12" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/><text x="330" y="104" text-anchor="middle">Compile</text>
+<rect x="470" y="70" width="150" height="56" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="545" y="104" text-anchor="middle">Run</text>
+<rect x="685" y="70" width="135" height="56" rx="12" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/><text x="752" y="104" text-anchor="middle">Fix errors</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="190" y1="98" x2="245" y2="98"/><line x1="405" y1="98" x2="460" y2="98"/><line x1="620" y1="98" x2="675" y2="98"/>
+<path d="M752 126 C752 160, 115 160, 115 132"/>
+</g>
+</svg>

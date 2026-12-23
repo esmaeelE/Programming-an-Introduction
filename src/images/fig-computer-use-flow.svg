@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="210" viewBox="0 0 940 210" font-family="'Segoe UI',Arial,sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+<rect width="940" height="210" fill="#fff"/>
+<text x="470" y="30" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Who used computers changed over time</text>
+<g font-size="14" fill="#0f172a" text-anchor="middle">
+<rect x="30" y="80" width="170" height="65" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2"/><text x="115" y="107" font-weight="700">Mainframes</text><text x="115" y="127" font-size="12" fill="#475569">govt/business labs</text>
+<rect x="240" y="80" width="170" height="65" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="325" y="107" font-weight="700">Minicomputers</text><text x="325" y="127" font-size="12" fill="#475569">departments/universities</text>
+<rect x="450" y="80" width="170" height="65" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="535" y="107" font-weight="700">Personal computers</text><text x="535" y="127" font-size="12" fill="#475569">homes/schools/offices</text>
+<rect x="660" y="80" width="120" height="65" rx="12" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/><text x="720" y="107" font-weight="700">Internet</text><text x="720" y="127" font-size="12" fill="#475569">global network</text>
+<rect x="820" y="80" width="90" height="65" rx="12" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/><text x="865" y="107" font-weight="700">Everywhere</text><text x="865" y="127" font-size="12" fill="#475569">phones/cloud</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)">
+<line x1="200" y1="112" x2="230" y2="112"/><line x1="410" y1="112" x2="440" y2="112"/><line x1="620" y1="112" x2="650" y2="112"/><line x1="780" y1="112" x2="810" y2="112"/>
+</g>
+</svg>

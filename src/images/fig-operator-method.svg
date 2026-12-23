@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+  <rect width="800" height="370" fill="#fff"/>
+  <text x="400" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">a + b is really a.method call</text>
+  <rect x="50" y="90" width="250" height="80" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="175" y="126" text-anchor="middle" font-size="19" font-weight="700" fill="#1e3a8a">MyNum c = a + b;</text>
+  <text x="175" y="152" text-anchor="middle" font-size="14" fill="#475569">natural syntax</text>
+  <line x1="300" y1="130" x2="430" y2="130" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="365" y="120" text-anchor="middle" font-size="14" fill="#334155">same thing</text>
+  <rect x="440" y="90" width="310" height="80" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="595" y="126" text-anchor="middle" font-size="17" font-weight="700" fill="#065f46">a.operator+(b)</text>
+  <text x="595" y="152" text-anchor="middle" font-size="14" fill="#475569">the method that really runs</text>
+  <rect x="50" y="220" width="700" height="90" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="70" y="250" font-size="15" font-weight="700" fill="#0f172a">MyNum operator + (const MyNum&amp; a) const</text>
+  <text x="70" y="276" font-size="15" fill="#334155">{ return MyNum(val + a.val); }</text>
+  <text x="70" y="300" font-size="14" fill="#64748b">left operand is *this, right operand is the argument</text>
+  <text x="400" y="350" text-anchor="middle" font-size="14" fill="#475569">overloading only changes the syntax, never the meaning of the operator</text>
+</svg>

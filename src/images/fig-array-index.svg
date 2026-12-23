@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" font-family="'Segoe UI',Arial,sans-serif">
+<rect width="860" height="220" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Array elements and indexes</text>
+<text x="430" y="58" text-anchor="middle" font-size="14" fill="#475569">int nums[4] = {10, 20, 30, 40};</text>
+<g font-size="18" text-anchor="middle">
+<rect x="170" y="90" width="110" height="60" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="225" y="128" fill="#0f172a">10</text>
+<rect x="280" y="90" width="110" height="60" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="335" y="128" fill="#0f172a">20</text>
+<rect x="390" y="90" width="110" height="60" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="445" y="128" fill="#0f172a">30</text>
+<rect x="500" y="90" width="110" height="60" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="555" y="128" fill="#0f172a">40</text>
+</g>
+<g font-size="14" fill="#64748b" text-anchor="middle">
+<text x="225" y="175">index 0</text><text x="335" y="175">index 1</text><text x="445" y="175">index 2</text><text x="555" y="175">index 3</text>
+</g>
+<text x="430" y="205" text-anchor="middle" font-size="14" fill="#475569">First element is nums[0], last is nums[3].</text>
+</svg>

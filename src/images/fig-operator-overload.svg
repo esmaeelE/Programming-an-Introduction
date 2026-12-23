@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" font-family="'Segoe UI',Arial,sans-serif">
+<rect width="860" height="200" fill="#fff"/><text x="430" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Operator overloading gives meaning to operators</text>
+<rect x="90" y="75" width="170" height="60" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="175" y="112" text-anchor="middle" font-size="16">Point(1,2)</text>
+<text x="300" y="112" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">+</text>
+<rect x="340" y="75" width="170" height="60" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="425" y="112" text-anchor="middle" font-size="16">Point(3,4)</text>
+<text x="560" y="112" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">=</text>
+<rect x="600" y="75" width="170" height="60" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="685" y="112" text-anchor="middle" font-size="16">Point(4,6)</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260" font-family="'Segoe UI',Arial,sans-serif">
+<rect width="820" height="260" fill="#fff"/>
+<text x="410" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Basic structure of a C++ program</text>
+<rect x="70" y="60" width="680" height="160" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="100" y="95" font-family="monospace" font-size="16" fill="#2563eb">#include &lt;iostream&gt;</text>
+<text x="560" y="95" font-size="14" fill="#475569">header/library</text>
+<text x="100" y="130" font-family="monospace" font-size="16" fill="#0f172a">int main() {</text>
+<text x="560" y="130" font-size="14" fill="#475569">program starts here</text>
+<text x="130" y="165" font-family="monospace" font-size="16" fill="#16a34a">std::cout &lt;&lt; "Hello";</text>
+<text x="560" y="165" font-size="14" fill="#475569">statement</text>
+<text x="100" y="200" font-family="monospace" font-size="16" fill="#0f172a">}</text>
+<text x="560" y="200" font-size="14" fill="#475569">end of main</text>
+</svg>

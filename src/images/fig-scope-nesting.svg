@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="345" viewBox="0 0 760 345" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+  <rect width="760" height="345" fill="#fff"/>
+  <text x="380" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Scopes nest like boxes</text>
+  <rect x="60" y="60" width="640" height="240" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="80" y="86" font-size="15" font-weight="700" fill="#0f172a">global scope</text>
+  <text x="200" y="86" font-size="13" fill="#64748b">visible everywhere below</text>
+  <rect x="90" y="102" width="580" height="88" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="110" y="128" font-size="15" font-weight="700" fill="#1e3a8a">namespace / function scope</text>
+  <rect x="120" y="142" width="250" height="40" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="245" y="168" text-anchor="middle" font-size="14" fill="#065f46">parameter int n</text>
+  <rect x="400" y="142" width="250" height="40" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="525" y="168" text-anchor="middle" font-size="14" fill="#065f46">local int total</text>
+  <rect x="120" y="206" width="530" height="76" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="140" y="232" font-size="15" font-weight="700" fill="#92400e">inner block { }</text>
+  <rect x="150" y="244" width="230" height="30" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+  <text x="265" y="264" text-anchor="middle" font-size="13" fill="#991b1b">int temp</text>
+  <text x="400" y="264" font-size="13" fill="#64748b">only alive inside these braces</text>
+  <text x="380" y="325" text-anchor="middle" font-size="14" fill="#475569">inner code can see outer names; outer code cannot see inner names</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="275" viewBox="0 0 830 275" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+  <rect width="830" height="275" fill="#fff"/>
+  <text x="415" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">How arguments reach a function</text>
+  <text x="150" y="70" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Pass by value</text>
+  <rect x="30" y="88" width="115" height="70" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="87" y="114" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">int x = 5</text>
+  <text x="87" y="136" text-anchor="middle" font-size="13" fill="#475569">change(x)</text>
+  <line x1="145" y1="123" x2="160" y2="123" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="165" y="88" width="115" height="70" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="222" y="114" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">int i = 5</text>
+  <text x="222" y="136" text-anchor="middle" font-size="13" fill="#475569">i = 10</text>
+  <rect x="30" y="180" width="250" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="155" y="205" text-anchor="middle" font-size="14" fill="#0f172a">copy: x stays 5</text>
+  <text x="420" y="70" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Pass by reference</text>
+  <rect x="300" y="88" width="115" height="70" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="357" y="114" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">int x = 5</text>
+  <text x="357" y="136" text-anchor="middle" font-size="13" fill="#475569">change(x)</text>
+  <line x1="415" y1="123" x2="430" y2="123" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="435" y="88" width="115" height="70" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="492" y="114" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">int&amp; i = x</text>
+  <text x="492" y="136" text-anchor="middle" font-size="13" fill="#475569">i = 10</text>
+  <rect x="300" y="180" width="250" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="425" y="205" text-anchor="middle" font-size="14" fill="#0f172a">alias: x becomes 10</text>
+  <text x="690" y="70" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Pass by address</text>
+  <rect x="570" y="88" width="115" height="70" rx="8" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="627" y="114" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">int x = 5</text>
+  <text x="627" y="136" text-anchor="middle" font-size="13" fill="#475569">change(&amp;x)</text>
+  <line x1="685" y1="123" x2="700" y2="123" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="705" y="88" width="115" height="70" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="762" y="114" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">int* i = &amp;x</text>
+  <text x="762" y="136" text-anchor="middle" font-size="13" fill="#475569">*i = 10</text>
+  <rect x="570" y="180" width="250" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="695" y="205" text-anchor="middle" font-size="14" fill="#0f172a">pointer: x becomes 10</text>
+  <text x="450" y="255" text-anchor="middle" font-size="14" fill="#475569">value = a copy, reference and address reach the original variable</text>
+</svg>

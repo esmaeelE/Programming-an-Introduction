@@ -1,0 +1,33 @@
+[book]
+title = "Introduction to Programming with C++"
+authors = ["Esmaeel"]
+description = "A beginner-friendly introduction to programming in modern C++20 for CS students"
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+no-section-label = true
+additional-css = ["theme/custom.css"]
+additional-js = ["theme/custom.js"]
+git-repository-url = "https://github.com/esmaeelE/Programming-an-Introduction"
+edit-url-template = "https://github.com/esmaeelE/Programming-an-Introduction/edit/main/{path}"
+site-url = "/Programming-an-Introduction/"
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.search]
+limit-results = 15
+teaser-word-count = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3

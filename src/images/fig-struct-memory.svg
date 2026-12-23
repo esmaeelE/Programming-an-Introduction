@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" font-family="'Segoe UI',Arial,sans-serif">
+<rect width="820" height="220" fill="#fff"/>
+<text x="410" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">A struct groups related data</text>
+<rect x="280" y="60" width="260" height="120" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="410" y="90" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Student</text>
+<line x1="280" y1="100" x2="540" y2="100" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="310" y="130" font-size="15" fill="#334155">name = "Amina"</text>
+<text x="310" y="158" font-size="15" fill="#334155">year = 1</text>
+<text x="410" y="205" text-anchor="middle" font-size="14" fill="#475569">One object can hold multiple fields.</text>
+</svg>

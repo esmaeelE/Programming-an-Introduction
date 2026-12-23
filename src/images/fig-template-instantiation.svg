@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="365" viewBox="0 0 760 365" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+  <rect width="760" height="365" fill="#fff"/>
+  <text x="380" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">A template generates real functions</text>
+  <rect x="40" y="110" width="200" height="80" rx="12" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="140" y="143" text-anchor="middle" font-size="15" font-weight="600" fill="#5b21b6">template&lt;typename T&gt;</text>
+  <text x="140" y="167" text-anchor="middle" font-size="14" fill="#6d28d9">void swap(T&amp;a, T&amp;b)</text>
+  <line x1="240" y1="150" x2="320" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="280" y="140" text-anchor="middle" font-size="13" fill="#475569">compiler</text>
+  <text x="280" y="175" text-anchor="middle" font-size="13" fill="#475569">sees T = ...</text>
+  <line x1="320" y1="150" x2="418" y2="95" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="425" y="60" width="230" height="70" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="540" y="90" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">swap&lt;int&gt;</text>
+  <text x="540" y="112" text-anchor="middle" font-size="13" fill="#475569">int version</text>
+  <line x1="320" y1="150" x2="418" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="425" y="150" width="230" height="70" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="540" y="180" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">swap&lt;double&gt;</text>
+  <text x="540" y="202" text-anchor="middle" font-size="13" fill="#475569">double version</text>
+  <line x1="320" y1="150" x2="418" y2="275" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="425" y="240" width="230" height="70" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="540" y="270" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">swap&lt;string&gt;</text>
+  <text x="540" y="292" text-anchor="middle" font-size="13" fill="#475569">string version</text>
+  <text x="380" y="345" text-anchor="middle" font-size="14" fill="#475569">one template, one concrete function generated per type you use</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" font-family="'Segoe UI',Arial,sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+<rect width="860" height="220" fill="#fff"/><text x="430" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">One template, many types</text>
+<rect x="330" y="70" width="200" height="60" rx="12" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+<text x="430" y="106" text-anchor="middle" font-weight="700" fill="#5b21b6">template add&lt;T&gt;</text>
+<rect x="90" y="160" width="170" height="45" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="175" y="188" text-anchor="middle">add&lt;int&gt;</text>
+<rect x="345" y="160" width="170" height="45" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="430" y="188" text-anchor="middle">add&lt;double&gt;</text>
+<rect x="600" y="160" width="170" height="45" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="685" y="188" text-anchor="middle">add&lt;string&gt;</text>
+<line x1="390" y1="130" x2="200" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="430" y1="130" x2="430" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="470" y1="130" x2="660" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+</svg>

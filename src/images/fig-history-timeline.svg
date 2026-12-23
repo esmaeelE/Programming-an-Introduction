@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="345" viewBox="0 0 900 345" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="t" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="345" fill="#fff"/>
+  <text x="450" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">From early machines to C++</text>
+  <text x="450" y="58" text-anchor="middle" font-size="14" fill="#64748b">five steps that led from room-sized machines to modern C++</text>
+  <line x1="45" y1="190" x2="875" y2="190" stroke="#94a3b8" stroke-width="3" marker-end="url(#t)"/>
+  <circle cx="110" cy="190" r="9" fill="#f59e0b" stroke="#fff" stroke-width="2.5"/>
+  <line x1="110" y1="179" x2="110" y2="174" stroke="#f59e0b" stroke-width="2"/>
+  <text x="110" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#f59e0b">1940s–50s</text>
+  <text x="110" y="146" text-anchor="middle" font-size="13" fill="#334155">Punch cards,</text>
+  <text x="110" y="166" text-anchor="middle" font-size="13" fill="#334155">IBM mainframes</text>
+  <circle cx="285" cy="190" r="9" fill="#3b82f6" stroke="#fff" stroke-width="2.5"/>
+  <line x1="285" y1="201" x2="285" y2="206" stroke="#3b82f6" stroke-width="2"/>
+  <text x="285" y="230" text-anchor="middle" font-size="15" font-weight="700" fill="#3b82f6">1969</text>
+  <text x="285" y="252" text-anchor="middle" font-size="13" fill="#334155">Unix on the</text>
+  <text x="285" y="272" text-anchor="middle" font-size="13" fill="#334155">PDP-7 at Bell Labs</text>
+  <circle cx="460" cy="190" r="9" fill="#10b981" stroke="#fff" stroke-width="2.5"/>
+  <line x1="460" y1="179" x2="460" y2="174" stroke="#10b981" stroke-width="2"/>
+  <text x="460" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#10b981">1972</text>
+  <text x="460" y="146" text-anchor="middle" font-size="13" fill="#334155">C language,</text>
+  <text x="460" y="166" text-anchor="middle" font-size="13" fill="#334155">Unix rewritten in C</text>
+  <circle cx="635" cy="190" r="9" fill="#8b5cf6" stroke="#fff" stroke-width="2.5"/>
+  <line x1="635" y1="201" x2="635" y2="206" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="635" y="230" text-anchor="middle" font-size="15" font-weight="700" fill="#8b5cf6">1979</text>
+  <text x="635" y="252" text-anchor="middle" font-size="13" fill="#334155">C with Classes</text>
+  <text x="635" y="272" text-anchor="middle" font-size="13" fill="#334155">renamed C++</text>
+  <circle cx="810" cy="190" r="9" fill="#ec4899" stroke="#fff" stroke-width="2.5"/>
+  <line x1="810" y1="179" x2="810" y2="174" stroke="#ec4899" stroke-width="2"/>
+  <text x="810" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#ec4899">1991 → 2020</text>
+  <text x="810" y="146" text-anchor="middle" font-size="13" fill="#334155">Linux appears,</text>
+  <text x="810" y="166" text-anchor="middle" font-size="13" fill="#334155">C++20 published</text>
+  <text x="450" y="320" text-anchor="middle" font-size="14" fill="#475569">punch cards → Unix → C → C++ → Linux and the C++20 standard</text>
+</svg>

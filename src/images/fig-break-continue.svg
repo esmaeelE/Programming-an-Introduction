@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="275" viewBox="0 0 780 275" font-family="'Segoe UI',Arial,sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><path d="M0,0 L10,3.5 L0,7 z" fill="#334155"/></marker></defs>
+  <rect width="780" height="275" fill="#fff"/>
+  <text x="390" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">break and continue inside a loop</text>
+  <rect x="330" y="60" width="150" height="40" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="405" y="86" text-anchor="middle" font-size="15" fill="#0f172a">i = 0; i &lt; 10</text>
+  <line x1="405" y1="100" x2="405" y2="132" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="330" y="137" width="150" height="40" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="405" y="163" text-anchor="middle" font-size="15" fill="#1e3a8a">iteration body</text>
+  <path d="M330 157 L230 157 L230 80 L325 80" fill="none" stroke="#16a34a" stroke-width="2" marker-end="url(#a)"/>
+  <text x="238" y="128" font-size="14" font-weight="600" fill="#16a34a">continue</text>
+  <text x="160" y="180" font-size="13" fill="#475569">skip rest of this</text>
+  <text x="160" y="198" font-size="13" fill="#475569">iteration, go to next</text>
+  <line x1="480" y1="157" x2="575" y2="157" stroke="#dc2626" stroke-width="2" marker-end="url(#a)"/>
+  <text x="500" y="146" font-size="14" font-weight="600" fill="#dc2626">break</text>
+  <rect x="580" y="137" width="150" height="40" rx="8" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+  <text x="655" y="163" text-anchor="middle" font-size="15" fill="#991b1b">leave loop</text>
+  <text x="655" y="205" text-anchor="middle" font-size="13" fill="#475569">code after loop runs</text>
+  <text x="405" y="245" text-anchor="middle" font-size="14" fill="#475569">without break/continue the loop simply finishes all iterations</text>
+</svg>

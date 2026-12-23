@@ -1,0 +1,42 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Run content checks
+        run: python3 source/check_book.py
+
+      - name: Check C++ compiler
+        run: |
+          if ! command -v g++ >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y g++
+          fi
+          g++ --version | head -1
+
+      - name: Compile C++ examples
+        run: python3 source/check_code_blocks.py
+
+      - name: Setup mdBook
+        uses: peaceiris/actions-mdbook@v2
+        with:
+          mdbook-version: '0.5.4'
+
+      - name: Build book
+        run: mdbook build
+
+      # Needs book/glossary.html for the real anchors, so it runs after build.
+      - name: Check glossary links
+        run: python3 source/link_glossary.py --check

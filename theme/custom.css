@@ -1,0 +1,576 @@
+/* =========================================================
+   Color variables
+   Uses mdBook's own variables so light/dark themes stay in sync.
+   ========================================================= */
+:root {
+    --cb-border: var(--table-border-color, #ddd);
+    --cb-muted-bg: var(--quote-bg, #f5f8ff);
+    --cb-code-bg: #1e1e2e;
+    --cb-link: var(--links, #1565c0);
+    --cb-accent: #448aff;
+
+    /* Callout boxes */
+    --cb-info-border: #448aff;
+    --cb-info-bg: #f0f7ff;
+    --cb-warn-border: #ff9800;
+    --cb-warn-bg: #fff8e1;
+    --cb-danger-border: #f44336;
+    --cb-danger-bg: #ffeef0;
+}
+
+.light, html:not(.js) {
+    --cb-code-bg: #f2f3f5;
+}
+
+html.navy, html.coal, html.ayu, html.rust {
+    --cb-info-bg: #10243a;
+    --cb-warn-bg: #3a2b0e;
+    --cb-danger-bg: #3a1418;
+}
+
+/* =========================================================
+   Base typography
+   ========================================================= */
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+html, body {
+    font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+.content p,
+.content li,
+.content blockquote {
+    line-height: 1.95;
+}
+
+.content main {
+    max-width: 880px;
+}
+
+.content main > h1:first-child {
+    margin-block-start: 0.2em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    line-height: 1.5;
+    margin-block-start: 1.7em;
+    margin-block-end: 0.6em;
+    scroll-margin-top: 5rem;
+}
+
+h1 { font-size: 1.8em; }
+h2 {
+    font-size: 1.45em;
+    border-bottom: 2px solid var(--cb-border);
+    padding-block-end: 0.3em;
+}
+h3 { font-size: 1.2em; }
+h4 { font-size: 1.08em; }
+
+/* =========================================================
+   Direction and alignment
+   ========================================================= */
+main {
+    direction: ltr;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+/* =========================================================
+   Images (figure-style: centered, rounded, soft shadow)
+   ========================================================= */
+.content main img,
+.content main p > img {
+    display: block;
+    margin: 1.6em auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+    border: 1px solid var(--cb-border);
+}
+
+/* =========================================================
+   Tables
+   ========================================================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.2em 0;
+    font-size: 0.95em;
+}
+
+th, td {
+    padding: 0.55em 0.8em;
+    border: 1px solid var(--cb-border);
+    vertical-align: top;
+}
+
+thead th {
+    background-color: var(--cb-muted-bg);
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 2px solid var(--cb-accent);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--cb-muted-bg);
+}
+
+tbody tr:hover td {
+    background-color: rgba(68, 138, 255, 0.08);
+}
+
+/* =========================================================
+   Lists
+   ========================================================= */
+ul, ol {
+    padding-inline-start: 1.9em;
+    padding-inline-end: 0;
+    margin-block: 0.8em;
+}
+
+li {
+    margin-block-end: 0.35em;
+}
+
+li > ul, li > ol {
+    margin-block: 0.3em;
+}
+
+li::marker {
+    color: var(--cb-accent);
+}
+
+/* =========================================================
+   Blockquotes
+   ========================================================= */
+blockquote {
+    border-inline-start: 4px solid var(--cb-accent);
+    padding: 0.65em 1em;
+    margin: 1.2em 0;
+    background-color: var(--cb-muted-bg);
+    border-radius: 0 6px 6px 0;
+}
+
+blockquote p {
+    margin-block: 0.3em;
+}
+
+/* =========================================================
+   Horizontal rule
+   ========================================================= */
+hr {
+    border: none;
+    border-block-start: 1px solid var(--cb-border);
+    margin-block: 2em;
+}
+
+/* =========================================================
+   Inline code and code blocks
+   ========================================================= */
+code, pre, code span {
+    font-family: "Fira Code", "Cascadia Code", "JetBrains Mono", monospace !important;
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: isolate;
+}
+
+code {
+    background-color: var(--cb-code-bg);
+    color: var(--inline-code-color, inherit);
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+    font-size: 0.88em;
+}
+
+pre {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 1em 1.2em;
+    border-radius: 8px;
+    border: 1px solid var(--cb-border);
+    background-color: var(--cb-code-bg);
+    margin: 1.2em 0;
+    line-height: 1.6;
+    tab-size: 4;
+}
+
+pre code {
+    background: none;
+    color: inherit;
+    padding: 0;
+    font-size: 0.92em;
+    white-space: pre;
+}
+
+pre::-webkit-scrollbar {
+    height: 8px;
+}
+
+pre::-webkit-scrollbar-thumb {
+    background: var(--cb-border);
+    border-radius: 4px;
+}
+
+/* Copy-to-clipboard button (injected by custom.js): subtle chip at
+   the top-right of each code block, revealed on hover. The button
+   lives in .cb-pre-wrap (not inside <pre>) so it stays put when
+   long lines scroll sideways. */
+:root {
+    --cb-copied: #2e7d32;
+}
+
+html.navy, html.coal, html.ayu, html.rust {
+    --cb-copied: #66bb6a;
+}
+
+.cb-pre-wrap {
+    position: relative;
+}
+
+.cb-pre-wrap > .copy-button {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    z-index: 2;
+    padding: 4px 7px;
+    border-radius: 6px;
+    background-color: var(--cb-muted-bg);
+    border: 1px solid var(--cb-border);
+    color: var(--cb-link);
+    font-family: inherit;
+    font-size: 0.75em;
+    line-height: 1.3;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+
+.cb-pre-wrap:hover > .copy-button,
+.cb-pre-wrap > .copy-button:focus-visible {
+    opacity: 0.9;
+}
+
+.cb-pre-wrap > .copy-button:hover {
+    opacity: 1;
+}
+
+.cb-pre-wrap > .copy-button.copied {
+    color: var(--cb-copied);
+    border-color: var(--cb-copied);
+    opacity: 1;
+}
+
+/* Touch devices have no hover: keep the button visible */
+@media (hover: none) {
+    .cb-pre-wrap > .copy-button {
+        opacity: 0.85;
+    }
+}
+
+@media print {
+    .cb-pre-wrap > .copy-button {
+        display: none;
+    }
+}
+
+/* =========================================================
+   Heading permalinks (injected by custom.js)
+   ========================================================= */
+.cb-anchor {
+    margin-inline-start: 0.4em;
+    font-size: 0.75em;
+    font-weight: 400;
+    color: var(--cb-accent);
+    text-decoration: none;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+    border: none;
+}
+
+h2:hover .cb-anchor,
+h3:hover .cb-anchor,
+h4:hover .cb-anchor,
+.cb-anchor:focus-visible {
+    opacity: 0.75;
+}
+
+.cb-anchor:hover {
+    opacity: 1 !important;
+    border: none;
+}
+
+/* =========================================================
+   Footnotes
+   ========================================================= */
+a.footnote-reference {
+    display: inline-flex;
+    align-items: baseline;
+    unicode-bidi: isolate;
+    direction: ltr;
+    margin-inline-end: 0.15em;
+    font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-variant-numeric: traditional;
+}
+
+a.footnote-reference sup {
+    font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-variant-numeric: traditional;
+    font-size: 0.75em;
+    vertical-align: super;
+}
+
+/* =========================================================
+   Info / warning / danger callouts
+   ========================================================= */
+.alert-info,
+.alert-warning,
+.alert-danger {
+    border-inline-start-width: 4px;
+    border-inline-start-style: solid;
+    padding: 0.6em 1em;
+    margin: 1.2em 0;
+    border-radius: 0 6px 6px 0;
+}
+
+.alert-info {
+    border-inline-start-color: var(--cb-info-border);
+    background-color: var(--cb-info-bg);
+}
+.alert-warning {
+    border-inline-start-color: var(--cb-warn-border);
+    background-color: var(--cb-warn-bg);
+}
+.alert-danger {
+    border-inline-start-color: var(--cb-danger-border);
+    background-color: var(--cb-danger-bg);
+}
+
+/* =========================================================
+   Links
+   ========================================================= */
+a {
+    color: var(--cb-link);
+    text-decoration: none;
+    border-block-end: 1px solid transparent;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+a:hover,
+a:focus-visible {
+    border-block-end-color: var(--cb-link);
+}
+
+:focus-visible {
+    outline: 2px solid var(--cb-accent);
+    outline-offset: 2px;
+}
+
+::selection {
+    background-color: var(--cb-accent);
+    color: #fff;
+}
+
+/* =========================================================
+   Sidebar navigation
+   ========================================================= */
+#mdbook-sidebar .chapter-item {
+    font-size: 0.92em;
+    line-height: 1.7;
+    list-style: none;
+}
+
+#mdbook-sidebar ol,
+#mdbook-sidebar ul {
+    list-style: none;
+    padding-inline-start: 0.4em;
+}
+
+#mdbook-sidebar .chapter-item a {
+    display: block;
+    padding: 0.15em 0.5em;
+    border-radius: 6px;
+    border: none;
+}
+
+#mdbook-sidebar .chapter-item a:hover {
+    background-color: var(--cb-muted-bg);
+    border: none;
+}
+
+#mdbook-sidebar .chapter-item a.active {
+    background-color: var(--cb-muted-bg);
+    color: var(--cb-link);
+    font-weight: 600;
+    border-inline-start: 3px solid var(--cb-accent);
+    border-radius: 0 6px 6px 0;
+}
+
+#mdbook-sidebar .chapter-item strong {
+    font-weight: 700;
+}
+
+/* Part titles (section headings in the sidebar) */
+#mdbook-sidebar .part-title {
+    list-style: none;
+    font-size: 0.78em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.55;
+    margin-top: 1.3em;
+    margin-bottom: 0.3em;
+    padding-inline: 0.5em;
+}
+
+/* "On this page" outline */
+#mdbook-sidebar .on-this-page {
+    font-size: 0.85em;
+    margin-top: 0.8em;
+    opacity: 0.8;
+}
+
+#mdbook-sidebar .on-this-page > ol {
+    margin-block: 0.3em;
+}
+
+/* =========================================================
+   Previous / next chapter buttons
+   ========================================================= */
+.nav-chapters {
+    border-radius: 8px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nav-chapters:hover {
+    background-color: var(--cb-muted-bg);
+    color: var(--cb-accent) !important;
+    border: none;
+}
+
+/* =========================================================
+   Reading progress bar (added by custom.js)
+   ========================================================= */
+.cb-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    background: linear-gradient(90deg, var(--cb-accent), #7c4dff);
+    z-index: 300;
+    pointer-events: none;
+}
+
+/* =========================================================
+   Back-to-top button (added by custom.js)
+   ========================================================= */
+.cb-back-to-top {
+    position: fixed;
+    inset-inline-start: 1.2rem;
+    inset-block-end: 1.2rem;
+    z-index: 200;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--cb-border);
+    background-color: var(--cb-muted-bg);
+    color: var(--cb-link);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(0.5rem);
+    transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+}
+
+.cb-back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+
+.cb-back-to-top:hover,
+.cb-back-to-top:focus-visible {
+    border-color: var(--cb-accent);
+}
+
+/* =========================================================
+   Small screens
+   ========================================================= */
+@media (max-width: 700px) {
+    html, body { font-size: 16px; }
+    .content main { max-width: 100%; }
+    pre { padding: 0.8em; font-size: 0.85em; }
+    table {
+        font-size: 0.9em;
+        display: block;
+        overflow-x: auto;
+    }
+    blockquote { padding: 0.5em 0.8em; }
+}
+
+/* =========================================================
+   Print
+   ========================================================= */
+@media print {
+    .sidebar,
+    #mdbook-menu-bar,
+    .menu-bar,
+    .nav-wrapper,
+    .cb-back-to-top,
+    .cb-progress,
+    .cb-anchor {
+        display: none !important;
+    }
+
+    .page-wrapper {
+        margin-inline: 0 !important;
+    }
+
+    .content main {
+        max-width: none;
+    }
+
+    html, body {
+        font-size: 11pt;
+        line-height: 1.6;
+    }
+
+    a {
+        color: #000;
+        text-decoration: underline;
+    }
+
+    h1, h2, h3, h4 {
+        break-after: avoid;
+    }
+
+    pre, blockquote, table, li {
+        break-inside: avoid;
+    }
+
+    blockquote {
+        border-inline-start: 2px solid #999;
+    }
+
+    code, pre {
+        font-size: 0.85em;
+    }
+}

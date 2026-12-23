@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" font-family="'Segoe UI',Arial,sans-serif">
+<rect width="860" height="240" fill="#fff"/>
+<text x="430" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Static member is shared</text>
+<rect x="110" y="80" width="170" height="70" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="195" y="120" text-anchor="middle" font-size="15" fill="#1e3a8a">object a</text>
+<rect x="320" y="80" width="170" height="70" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="405" y="120" text-anchor="middle" font-size="15" fill="#1e3a8a">object b</text>
+<rect x="530" y="80" width="170" height="70" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="615" y="120" text-anchor="middle" font-size="15" fill="#1e3a8a">object c</text>
+<rect x="320" y="170" width="170" height="45" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+<text x="405" y="198" text-anchor="middle" font-size="15" fill="#92400e">static total = 3</text>
+<line x1="195" y1="150" x2="360" y2="170" stroke="#94a3b8" stroke-width="2"/>
+<line x1="405" y1="150" x2="405" y2="170" stroke="#94a3b8" stroke-width="2"/>
+<line x1="615" y1="150" x2="450" y2="170" stroke="#94a3b8" stroke-width="2"/>
+</svg>

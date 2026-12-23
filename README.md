@@ -135,8 +135,9 @@ Build the printable PDF:
 ./source/build_pdf.sh
 ```
 
-CI (`.github/workflows/ci.yml`) runs both content checks, then builds the book
-with mdBook.
+CI (`.github/workflows/ci.yml`) runs both content checks, builds the book with
+mdBook, and on pushes to `main` deploys `book/` to GitHub Pages. In the repo
+settings, set **Pages → Source** to **GitHub Actions** (once).
 
 ## Notes
 
